@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>પ્રીતેશ કિરાણા સ્ટોર | પ્રીતેશ મહેતા</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #27ae60;
+            --secondary: #f1c40f;
+            --bg-dark: #0d0f0e;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Mukta', sans-serif; }
+
+        body {
+            background: var(--bg-dark);
+            color: white;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Decorative Background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -10%; left: -10%;
+            width: 300px; height: 300px;
+            background: var(--primary);
+            filter: blur(120px);
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        .container { width: 100%; max-width: 400px; }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 25px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+            text-align: center;
+        }
+
+        .header h1 { font-size: 26px; color: var(--secondary); margin-bottom: 5px; }
+        .owner-name { font-size: 18px; color: #fff; opacity: 0.9; margin-bottom: 20px; }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .feature {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--glass-border);
+            padding: 10px;
+            border-radius: 15px;
+            font-size: 14px;
+        }
+
+        /* QR Code Section */
+        .qr-section {
+            background: white;
+            padding: 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .qr-section img {
+            width: 150px;
+            height: 150px;
+            display: block;
+        }
+
+        .qr-label {
+            color: #333;
+            font-weight: 700;
+            font-size: 12px;
+            margin-top: 8px;
+            text-transform: uppercase;
+        }
+
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--primary), #2ecc71);
+            color: white;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 18px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        .footer { font-size: 12px; color: #888; margin-top: 10px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>પ્રીતેશ કિરાણા સ્ટોર</h1>
+                <div class="owner-name">પ્રીતેશ મહેતા</div>
+            </div>
+
+            <div class="features">
+                <div class="feature">🛒 તાજી વસ્તુઓ</div>
+                <div class="feature">💎 વ્યાજબી ભાવ</div>
+                <div class="feature">📦 હોમ ડિલિવરી</div>
+                <div class="feature">💳 ઓનલાઈન પેમેન્ટ</div>
+            </div>
+
+            <div class="qr-section">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=upi://pay?pa=9428907008@upi&pn=Pritesh%20Kirana&cu=INR" alt="Payment QR">
+                <div class="qr-label">Scan to Pay with UPI</div>
+            </div>
+
+            <a href="tel:9428907008" class="contact-btn">
+                📞 કોલ કરો: 9428907008
+            </a>
+
+            <div class="footer">
+                અમારા સ્ટોર પર પધારવા બદલ આભાર!
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/919428907008" class="whatsapp-float">
+        <svg width="30" height="30" fill="white" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.438 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+    </a>
+
+</body>
+</html>
